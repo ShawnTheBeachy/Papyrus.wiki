@@ -35,3 +35,5 @@ When you initialize the eBook it will get all the properties of the ePub (e.g. t
 await eBook.InitializeAsync();
 
 ```
+
+## Papyrus.HtmlParser
