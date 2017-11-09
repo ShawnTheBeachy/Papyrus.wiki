@@ -15,3 +15,23 @@ using (var stream = await ePubFile.OpenStreamForReadAsync())
 }
 
 ```
+
+### Creating the Papyrus eBook
+
+You'll need to create the eBook, handing it the `StorageFolder` to which you extracted the ePub.
+
+```C#
+
+var eBook = new EBook(targetFolder);
+
+```
+
+### Initializing the eBook
+
+When you initialize the eBook it will get all the properties of the ePub (e.g. the title, author, etc.)
+
+```C#
+
+await eBook.InitializeAsync();
+
+```
