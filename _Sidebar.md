@@ -7,3 +7,4 @@
         - [Extracting the ePub](./getting-started#extracting-the-epub-to-a-storage-folder)
         - [Creating the eBook](./getting-started#creating-the-ebook)
         - [Initializing the eBook](./getting-started#initializing-the-ebook)
+    - [Papyrus.HtmlParser](./getting-started#papyrus-html-parser)
