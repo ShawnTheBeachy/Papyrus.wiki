@@ -64,3 +64,7 @@ converter.Convert(html, string.Empty);
 ```
 
 You will now have access to a collection of `Block` elements which represent the converted HTML.
+
+### Parsing with CSS
+
+The second parameter in the `Convert` method takes CSS styles. Getting the CSS styles is optional, but will help to display the UI more closely to how it is displayed in HTML. You may use whatever method you wish to get the CSS content, now that you can parse the location of the stylesheets from the HTML. The EBook class does have an extension method which takes an absolute path to a file inside its folder and returns the file. E.g. `Book.GetFileAsync("C:/Path/To/The/EBook/styles/styles.css");` I intend to build the CSS loading functionality right into Papyrus in the future. If you opt not to get the CSS, just pass an empty string to the parser.
