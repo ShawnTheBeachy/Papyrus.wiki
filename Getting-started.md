@@ -51,3 +51,16 @@ The `EBook.GetContentsAsync()` method has three different signatures. It can tak
 var html = await eBook.GetContentsAsync(item);
 
 ```
+
+### Parsing the HTML
+
+Parsing the HTML is as easy as
+
+```C#
+
+var converter = new Converter();
+converter.Convert(html, string.Empty);
+
+```
+
+You will now have access to a collection of `Block` elements which represent the converted HTML.
