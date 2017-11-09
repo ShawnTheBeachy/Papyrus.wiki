@@ -4,4 +4,4 @@
 
 * [Getting Started](./getting-started)
     - [Papyrus](./getting-started#papyrus)
-        - [Extracting the ePub](./getting-started#extracting-the-epub)
+        - [Extracting the ePub](./getting-started#extracting-the-epub-to-a-storage-folder)
