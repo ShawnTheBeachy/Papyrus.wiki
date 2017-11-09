@@ -46,4 +46,8 @@ Papyrus HTML Parser allows you to get a collection of `Block` elements which can
 
 The `EBook.GetContentsAsync()` method has three different signatures. It can take a `NavPoint`, a `SpineItem` or a `ManifestItem`.
 
+```C#
+
 var html = await eBook.GetContentsAsync(item);
+
+```
