@@ -8,3 +8,4 @@
         - [Creating the eBook](./getting-started#creating-the-ebook)
         - [Initializing the eBook](./getting-started#initializing-the-ebook)
     - [Papyrus.HtmlParser](./getting-started#papyrushtmlparser)
+        - [Getting the HTML](./getting-started#getting-the-html-content)
