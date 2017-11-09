@@ -9,3 +9,5 @@
         - [Initializing the eBook](./getting-started#initializing-the-ebook)
     - [Papyrus.HtmlParser](./getting-started#papyrushtmlparser)
         - [Getting the HTML](./getting-started#getting-the-html-content)
+        - [Parsing the HTML](./getting-started#parsing-the-html)
+        - [Parsing with CSS](./getting-started#parsing-with-css)
