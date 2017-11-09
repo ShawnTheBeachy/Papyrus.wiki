@@ -3,4 +3,4 @@
     - [Known issues](https://github.com/TastesLikeTurkey/Papyrus/issues)
 
 * [Documentation](./documentation)
-    - [Papyrus](.documentation#papyrus)
+    - [Papyrus](./documentation#papyrus)
