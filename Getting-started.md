@@ -36,4 +36,8 @@ await eBook.InitializeAsync();
 
 ```
 
+You can now get HTML content from your eBook. If you want to display the content using native controls, keep reading to see `Papyrus.HtmlParser` usage.
+
 ## Papyrus.HtmlParser
+
+Papyrus HTML Parser allows you to get a collection of `Block` elements which can be displayed in a `RichTextBlock`, representing the HTML. It makes for a much cleaner layout, but could potentially misrepresent the actual layout as displayed in HTML.
